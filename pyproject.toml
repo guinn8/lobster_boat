@@ -1,5 +1,5 @@
 [project]
-name = "lobster-claw"
+name = "lobster-boat"
 version = "0.1.0"
 description = "Markdown-declared claw runtime and sandbox referee."
 readme = "README.md"

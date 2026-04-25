@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-from lobster_claw.runtime import ClawRuntime
+from lobster_boat.runtime import ClawRuntime
 
 
 class FakeModelClient:

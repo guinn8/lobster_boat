@@ -3,11 +3,11 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-from lobster_claw.runtime import ClawRuntime, ClawRuntimeError, OpenAIModelClient
+from lobster_boat.runtime import ClawRuntime, ClawRuntimeError, OpenAIModelClient
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(prog="lobster_claw")
+    parser = argparse.ArgumentParser(prog="lobster_boat")
     subparsers = parser.add_subparsers(dest="command", required=True)
 
     run_parser = subparsers.add_parser("run", help="Run a Markdown claw.")
@@ -35,7 +35,7 @@ def main(argv: list[str] | None = None) -> int:
                 out_dir=args.out,
             )
         except ClawRuntimeError as exc:
-            parser.exit(status=1, message=f"lobster_claw: {exc}\n")
+            parser.exit(status=1, message=f"lobster_boat: {exc}\n")
 
         print(f"result: {run_result.result_path}")
         print(f"trace: {run_result.trace_path}")

@@ -6,7 +6,7 @@ from typing import Any
 
 import pytest
 
-from lobster_claw.runtime import ClawRuntime, ClawRuntimeError, load_claw
+from lobster_boat.runtime import ClawRuntime, ClawRuntimeError, load_claw
 
 
 class FakeModelClient:
